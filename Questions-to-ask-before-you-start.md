@@ -15,6 +15,8 @@ What areas of design are the guidelines going to support?
 
 Are the guidelines for internal teams? External designers/agencies working for you? The general public?
 
+What relationship do you want to set with the users? Inclusive? Proscriptive?
+
 ### Is the intention to create an internal support structure or team around the guidelines?
 
 Will someone be designated an owner or evangelist for the guidelines? 
