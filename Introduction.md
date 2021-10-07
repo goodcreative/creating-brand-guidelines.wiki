@@ -1,1 +1,0 @@
-Digital Brand Guidelines introduction.
