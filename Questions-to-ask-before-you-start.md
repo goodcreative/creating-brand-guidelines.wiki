@@ -7,7 +7,7 @@ What areas of design are the guidelines going to support?
 * Brand positioning and values?
 * Print design?
 * Interior/Exterior spaces?
-* Animation and film?é
+* Animation and film?
 * Social media?
 * Digital products?
 
