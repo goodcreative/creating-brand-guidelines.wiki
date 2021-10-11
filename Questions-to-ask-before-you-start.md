@@ -4,20 +4,26 @@ Because of the flexibility and functionality online guidelines can provide to th
 
 ## What design work are the guidelines primarily going to support?
 
-What areas of design are the guidelines going to support?
+### What areas of design are the guidelines going to support?
 
 * Brand positioning and values?
 * Print design?
 * Interior/Exterior spaces?
 * Animation and film?
-* Social media?
+* Social media?x
 * Digital products?
+
+Understanding this will allow you to focus your attention in the right places of design and content development, and also set the correct (or at least initial) scope for the project.
 
 ## Who will be using the guidelines?
 
-Are the guidelines for internal teams? External designers/agencies working for you? The general public?
+Who is the intended audience for the guidelines? Design teams within the client's organisation? External, third-party agencies and freelancers? The general public, including potential talent the client might want to attract?
 
-What relationship do you want to set with the users? Inclusive and collaborative? Proscriptive?
+The answer is likely to be a mix of groups, but identifying who is a priority for the client will inform content, design and development.
+
+### What relationship do you want to set with the users?
+
+Guidelines can be, on the one hand, a relatively static set of rules to ensure users design with consistency. Or they can be the hub around which a brand is developed collaboratively and inclusively.
 
 ## Is the intention to create an internal support structure or team around the guidelines?
 
