@@ -2,7 +2,7 @@
 
 ## Colours
 
-Giving descriptive names to all the primary brand colours is important. Web developers can take these names as the basis for CSS custom properties or design tokens. This can be suggested in the supporting copy or explicitly specced out.
+Giving descriptive names to all the primary brand colours is important in creating an accessible language around the brand. Web developers can take these names as the basis for CSS custom properties or design tokens. This can be suggested in the supporting copy or explicitly specced out.
 
 ## Logos
 
@@ -25,16 +25,21 @@ Images need to be intelligible at small screen sizes. Keep them simple and use t
 
 ## Animation
 
-* Animations take time and care to create, so they should be used sparingly and only in situations where an animation is the best way to highlight or demonstrate part of the guidelines.
-    * e.g. Showing an animated element moving
-    * e.g. Showing timing examples
-    * e.g. Showing an animation asset
-    * e.g. Visualising the thinking behind the composition of a core brand asset.
-    * e.g. Showing the association between two aspects of the guidelines, such as colour and where it is used in a component or page’s composition.
-* Examples where an animation shouldn’t be used:
-    * Where the pertinent information is in the last frame or a small part of the animation:
-        * e.g. A layout rule animating into existence and only being complete at the end of the animation.
-        * e.g. A static asset or layout example, with the elements animating in to their final, real-world positions.
+Animations take time and care to create, so they should be used sparingly and only in situations where an animation is the best way to highlight or demonstrate part of the guidelines.
+
+Examples where an animation can be useful or necessary:
+
+* e.g. Showing an animated element moving
+* e.g. Showing timing examples
+* e.g. Showing an animation asset
+* e.g. Visualising the thinking behind the composition of a core brand asset.
+* e.g. Showing the association between two aspects of the guidelines, such as colour and where it is used in a component or page’s composition.
+
+Examples where an animation shouldn’t be used:
+
+* Where the pertinent information is in the last frame or a small part of the animation:
+    * e.g. A layout rule animating into existence and only being complete at the end of the animation.
+    * e.g. A static asset or layout example, with the elements animating in to their final, real-world positions.
 
 ## Design Tokens
 

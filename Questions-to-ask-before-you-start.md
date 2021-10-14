@@ -1,23 +1,28 @@
 ## Introduction
 
-Because of the flexibility and functionality online guidelines can provide to the user, it's important to understand who those users are going to be, and for what reasons they'll be working with the guidelines. Here are some questions worth asking before you start planning and creating content. Knowing the answers will focus your efforts and lead to a better product.
+Because of the flexibility and functionality online guidelines can provide to the user, it's important to understand who those users are going to be, and for what reasons they'll be working with the guidelines. 
+
+Here are some questions worth asking before you start planning and creating content. Knowing the answers will focus your efforts and lead to a better product.
 
 ## What design work are the guidelines primarily going to support?
 
-### What areas of design are the guidelines going to support?
-
-* Brand positioning and values
-* Print design
-* Interior/Exterior spaces
-* Animation and film
-* Social media
-* Digital products
+* Brand positioning and values?
+* Print?
+* Packaging?
+* Interior/Exterior spaces?
+* Animation and film?
+* Social media?
+* Digital products?
 
 Understanding this will allow you to focus your attention in the right places of design and content development, and also set the correct (or at least initial) scope for the project.
 
 ## Who will be using the guidelines?
 
-Who is the intended audience for the guidelines? Design teams within the client's organisation? External, third-party agencies and freelancers? The general public, including potential talent the client might want to attract?
+Who is the intended audience for the guidelines?
+
+* Design teams within the client organisation?
+* External, third-party agencies and freelancers working directly for the client?
+* The general public, including potential talent the client might want to attract?
 
 The answer is likely to be a mix of groups, but identifying who is a priority for the client will inform content, design and development.
 
