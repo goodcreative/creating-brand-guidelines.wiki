@@ -6,12 +6,12 @@ Because of the flexibility and functionality online guidelines can provide to th
 
 ### What areas of design are the guidelines going to support?
 
-* Brand positioning and values?
-* Print design?
-* Interior/Exterior spaces?
-* Animation and film?
-* Social media?x
-* Digital products?
+* Brand positioning and values
+* Print design
+* Interior/Exterior spaces
+* Animation and film
+* Social media
+* Digital products
 
 Understanding this will allow you to focus your attention in the right places of design and content development, and also set the correct (or at least initial) scope for the project.
 
