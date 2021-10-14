@@ -35,3 +35,7 @@ Images need to be intelligible at small screen sizes. Keep them simple and use t
     * Where the pertinent information is in the last frame or a small part of the animation:
         * e.g. A layout rule animating into existence and only being complete at the end of the animation.
         * e.g. A static asset or layout example, with the elements animating in to their final, real-world positions.
+
+## Design Tokens
+
+Design Tokens provide a platform-agnostic way of managing key brand and design values and assets. As such, they are a part of the digital guidelines that could be included relatively early, maybe in general terms at least. The precise implementation would probably need internal discussion and more work, but highlighting which elements of the guidelines should form the basis for a system of design tokens would be worthwhile, particularly for a client with a strong digital requirement or presence.
