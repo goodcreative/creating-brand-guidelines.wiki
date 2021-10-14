@@ -13,11 +13,11 @@ The digital use of logos should be considered when creating logos. These could i
 
 A suite of logos should include one that will work in these situations.
 
-Sizes for digital logos expressed solely in pixels can be problematic, because pixel density and the resulting physical size of the logo vary depend on the device display. It may be useful to provide some physical size guides for different uses (e.g. mobile phone, Video/TV, desktop/laptop computers, etc.)
+Logos (and other graphical brand assets) should be designed to whole-pixel dimensions if possible. But sizes for digital logos expressed solely in pixels can be problematic, because pixel density and the resulting physical size of the logo vary depend on the device display. It may be useful to provide some physical size guides for different uses (e.g. mobile phone, Video/TV, desktop/laptop/tablet computers, etc.)
 
 ## Images
 
-A review of other brand guidelines, complex diagrams are not used for high-level brand definition work. Brand pillars or foundations or claims or whatever they’re called at generally “Heading + Text”, either as basic text or in a table.
+Reviewing other brand guidelines, it's generally the case that complex diagrams are not used for high-level brand definition work. Brand pillars / foundations / claims or whatever they’re called are generally presented a basic "header + text" format. The copy should do the heavy lifting here.
 
 Image and Caption combinations that rely on a specific layout or spatial arrangement won’t work as part of a responsive design.
 
@@ -25,22 +25,24 @@ Images need to be intelligible at small screen sizes. Keep them simple and use t
 
 ## Animation
 
-Animations take time and care to create, so they should be used sparingly and only in situations where an animation is the best way to highlight or demonstrate part of the guidelines.
+Animations take time and care to create, as well as time to watch and understand. Therefore, they should be used sparingly and only in situations where an animation, rather than a static image or diagram, is the best way to highlight or demonstrate part of the guidelines.
 
 Examples where an animation can be useful or necessary:
 
-* e.g. Showing an animated element moving
-* e.g. Showing timing examples
-* e.g. Showing an animation asset
+* e.g. Showing a user interface animation
+* e.g. Showing timing examples for animations
+* e.g. Showing a live animation asset
 * e.g. Visualising the thinking behind the composition of a core brand asset.
 * e.g. Showing the association between two aspects of the guidelines, such as colour and where it is used in a component or page’s composition.
 
 Examples where an animation shouldn’t be used:
 
-* Where the pertinent information is in the last frame or a small part of the animation:
+* Where the pertinent information is only contained in a small part of the animation:
     * e.g. A layout rule animating into existence and only being complete at the end of the animation.
     * e.g. A static asset or layout example, with the elements animating in to their final, real-world positions.
 
 ## Design Tokens
 
-Design Tokens provide a platform-agnostic way of managing key brand and design values and assets. As such, they are a part of the digital guidelines that could be included relatively early, maybe in general terms at least. The precise implementation would probably need internal discussion and more work, but highlighting which elements of the guidelines should form the basis for a system of design tokens would be worthwhile, particularly for a client with a strong digital requirement or presence.
+Design Tokens can provide a platform-agnostic way of managing key brand and design values and assets. As such, they are a part of the digital guidelines that could be included relatively early in the creation process.
+
+The precise implementation (e.g. agreeing naming conventions) would need internal and client discussions, but highlighting which elements of the guidelines should form the basis for a system of design tokens would be worthwhile, particularly for a client with a strong digital requirement or presence.
