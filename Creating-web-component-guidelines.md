@@ -32,7 +32,7 @@ A component will often be composed of common design patterns (e.g. elements of a
 
 ### Content
 
-Understanding the types of content a component contains is extremely important when building the component, so it’s important to document the range of content within the component and what reasonable limits the design is intended to support. These limits should be connected to the component’s function, so it’s okay to be prescriptive (e.g. giving a reasonable word count), and if a component needs to accommodate a wide amount of content, different layouts or component variants can be designed and implemented to accommodate this.
+Understanding the types of content a component contains is extremely important when building the component, so it’s important to document the range of content within the component and what reasonable limits the design is intended to support. These limits should be connected to the component’s function, so it’s okay to be proscriptive (e.g. giving a reasonable word count), and if a component needs to accommodate a wide amount of content, different layouts or component variants can be designed and implemented to accommodate this.
 
 ### Implementation
 
