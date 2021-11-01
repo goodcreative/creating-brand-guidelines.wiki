@@ -9,7 +9,7 @@ Giving descriptive names to all the primary brand colours is important in creati
 The digital use of logos should be considered when creating logos. These could include:
 
 * Social Media avatars (typically square or circular)
-* Website favicon (16px square)
+* Website favicon (16px square minimum)
 
 A suite of logos should include one that will work in these situations.
 
@@ -21,7 +21,7 @@ Reviewing other brand guidelines, it's generally the case that complex diagrams 
 
 Image and Caption combinations that rely on a specific layout or spatial arrangement won’t work as part of a responsive design.
 
-Images need to be intelligible at small screen sizes. Keep them simple and use them to illustrate points that are made in the captions or associated text. Guidelines are often clearer when expressed in copy and supported by example images? We need to keep things accessible. Rules only baked into images aren’t really good enough for this.
+Images need to be intelligible at small screen sizes. Keep them simple and use them to illustrate points that are made in the captions or associated text. Guidelines are often clearer when expressed in copy and supported by example images. We need to keep things accessible. Rules and information only baked into images aren’t really good enough for this.
 
 ## Animation
 

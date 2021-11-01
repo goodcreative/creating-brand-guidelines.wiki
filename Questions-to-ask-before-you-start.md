@@ -1,6 +1,6 @@
 ## Introduction
 
-Because of the flexibility and functionality online guidelines can provide to the user, it's important to understand who those users are going to be, and for what reasons they'll be working with the guidelines. 
+Because of the flexibility and functionality online guidelines can provide to the user, it's important to understand who those users are going to be, and for what reasons they'll be working with the guidelines.
 
 Here are some questions worth asking before you start planning and creating content. Knowing the answers will focus your efforts and lead to a better product.
 
@@ -24,7 +24,7 @@ Who is the intended audience for the guidelines?
 * External, third-party agencies and freelancers working directly for the client?
 * The general public, including potential talent the client might want to attract?
 
-The answer is likely to be a mix of groups, but identifying who is a priority for the client will inform content, design and development.
+The answer is likely to be a mix of groups, but identifying who is a priority for the client will help inform content, design and development.
 
 ### What relationship do you want to set with the users?
 
