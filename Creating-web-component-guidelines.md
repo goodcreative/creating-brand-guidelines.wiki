@@ -41,3 +41,30 @@ TBA
 ### States
 
 TBA
+
+## Example Component
+
+### Media Card component
+
+**Name**
+
+Media Promo Card
+
+**Purpose**
+
+This component is a promotional component used to direct a user to a larger page or section of content. It is the most prominent type of promotional component, so should be used sparingly, as a primary action component on a page or section of content.
+
+**Design Patterns**
+
+This component uses the following design patterns:
+
+* Card - Standard version
+* Button - Primary Positive variant
+* Text Hierarchy - Standard Prose styles
+
+**Content**
+
+* Image
+* Title
+* Description paragraph
+* CTA Button(s)
